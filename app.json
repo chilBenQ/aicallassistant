@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "AI Call Assistant",
+    "slug": "aicallassistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.READ_PHONE_STATE",
+        "android.permission.ANSWER_PHONE_CALLS", 
+        "android.permission.CALL_PHONE",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_CALL_LOG"
+      ]
+    },
+    "plugins": [
+      "@config-plugins/react-native-call-detection"
+    ]
+  }
+}

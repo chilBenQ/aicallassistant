@@ -1,0 +1,36 @@
+{
+  "testDevices": [
+    {
+      "name": "Android 10",
+      "apiLevel": 29,
+      "permissions": ["READ_PHONE_STATE", "CALL_PHONE", "POST_NOTIFICATIONS"]
+    },
+    {
+      "name": "Android 11", 
+      "apiLevel": 30,
+      "permissions": ["READ_PHONE_STATE", "CALL_PHONE", "POST_NOTIFICATIONS", "READ_CALL_LOG"]
+    },
+    {
+      "name": "Android 12",
+      "apiLevel": 31,
+      "permissions": ["READ_PHONE_STATE", "CALL_PHONE", "POST_NOTIFICATIONS", "READ_CALL_LOG"]
+    },
+    {
+      "name": "Android 13",
+      "apiLevel": 33,
+      "permissions": ["READ_PHONE_STATE", "CALL_PHONE", "POST_NOTIFICATIONS", "READ_CALL_LOG"]
+    },
+    {
+      "name": "Android 14",
+      "apiLevel": 34,
+      "permissions": ["READ_PHONE_STATE", "CALL_PHONE", "POST_NOTIFICATIONS", "READ_CALL_LOG"]
+    }
+  ],
+  "testScenarios": [
+    "incoming_call_detection",
+    "spam_number_rejection", 
+    "ai_assistant_intervention",
+    "notification_display",
+    "background_service"
+  ]
+}
